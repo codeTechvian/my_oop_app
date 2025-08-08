@@ -13,10 +13,10 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       home: Scaffold(
         appBar: AppBar(
-          title: Text('Object Oreinted Programming'),
+          title: const Text('Object Oreinted Programming'),
         ),
-        body:
-            Center(child: Text('Hello, OOP!', style: TextStyle(fontSize: 24))),
+        body: const Center(
+            child: Text('Hello, OOP!', style: TextStyle(fontSize: 24))),
       ),
     );
   }
